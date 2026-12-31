@@ -1,0 +1,10 @@
+title = "Repository gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated build artifacts and installed dependencies are not committed source."
+paths = [
+  '''(^|/)(\.next|node_modules)(/|$)''',
+]
